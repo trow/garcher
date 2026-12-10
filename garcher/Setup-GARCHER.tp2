@@ -1,0 +1,226 @@
+BACKUP ~GArcher/backup~ // Backup directory 
+AUTHOR ~wyk1987314@sina.com~ // Author's e-mail address 
+LANGUAGE ~Chinese(Simplified)~ ~chs~ ~GArcher/chs/setup.tra~ // Chinese(Simplified)
+
+//****************************
+//   Prist(?) Kit - lancer
+//****************************
+
+BEGIN @001 // GArcher Kit 
+
+ADD_KIT ~GArcher~ // GArcher
+~GArcher              1           1           1           1           1           1		           1           1~
+~GArcher       2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+~GArcher              13       0        16       0       0        17~
+~GArcher              0        0       0       0       0        0~
+~GArcher              0      0       0       0       0       0~
+~GArcher              0      0       0       0       0       0~
+~GArcher              0       1       0       1       1       1       0       1       0~
+~GArcher              0       0       0       0       0       0~
+~GArcher/GArcher.2DA~
+~~
+~0x00004000 2~
+~GAR~
+~*  *  *  BAG29  RING06  RING40  *  BOOT01  AMUL21  BRAC15  BELT10  *  *  *  POTN52,5  POTN04,2  POTN14,5  SLNG05  *  STAF20~
+ SAY @002
+ SAY @003
+ SAY @004
+
+
+ADD_KIT ~GHERO~ // GArcher	 «∞…Ì
+~GHERO              1           1           1           1           1           1		           1           1~
+~GHERO       2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+~GHERO              13       0        16       0       0        17~
+~GHERO              0        0       0       0       0        0~
+~GHERO              0      0       0       0       0       0~
+~GHERO              0      0       0       0       0       0~
+~GHERO              0       1       0       1       1       1       0       1       0~
+~GHERO              0       0       0       0       0       0~
+~GARCHER/GHERO.2DA~
+~K_F_H~
+~0x00004000 2~
+~FI0~
+~*  *  *  BAG29  RING06  RING40  *  BOOT01  AMUL21  BRAC15  BELT10  *  *  *  POTN52,5  POTN04,2  POTN14,5  SLNG05  *  STAF20~
+ SAY @018
+ SAY @019
+ SAY @020
+
+  
+COPY_EXISTING ~Projectl.IDS~ ~override/Projectl.IDS~
+//
+ADD_PROJECTILE  ~garcher/G!DRAGON.pro~
+
+COPY ~GArcher/G!eruma.itm~ ~override/G!eruma.itm~   
+  SAY NAME1 @015
+  SAY NAME2 @015
+  SAY DESC @015
+WRITE_SHORT 0x9c ~%G!DRAGON%~
+//
+ADD_PROJECTILE  ~garcher/G!SRAIN2.pro~
+
+COPY ~GArcher/G!wacai.spl~ ~override/G!wacai.spl~   
+  SAY NAME1 @010
+  SAY NAME2 @010
+  SAY UNIDENTIFIED_DESC @011
+  SAY DESC @010
+WRITE_SHORT 0x98 ~%G!SRAIN2%~
+WRITE_SHORT 0xc0 ~%G!SRAIN2%~
+WRITE_SHORT 0xe8 ~%G!SRAIN2%~
+//
+ADD_PROJECTILE  ~garcher/G!SRAIN3.pro~
+
+COPY ~GArcher/G!srain3.spl~ ~override/G!srain3.spl~  
+
+WRITE_SHORT 0x98 ~%G!SRAIN3%~
+//
+ADD_PROJECTILE  ~garcher/G!SRAIN1.pro~
+
+COPY ~GArcher/g!srain2.spl~ ~override/g!srain2.spl~  
+  SAY NAME1 @012
+  SAY NAME2 @012
+  SAY DESC @012
+  WRITE_SHORT 0x98 ~%G!SRAIN1%~
+//
+COPY ~GArcher/g!srain1.spl~  ~override/g!srain1.spl~   
+  SAY NAME1 @012
+  SAY NAME2 @012
+  SAY DESC @012
+  WRITE_SHORT  0x98 ~%G!SRAIN1%~
+  WRITE_SHORT  0xc0 ~%G!SRAIN1%~
+  WRITE_SHORT  0xe8 ~%G!SRAIN1%~
+  WRITE_SHORT  0x110 ~%G!SRAIN1%~
+//
+
+COPY ~GArcher/G!MONEY.spl~ ~override/G!MONEY.spl~  // 
+
+COPY ~GArcher/G!SWORD.spl~ ~override/G!SWORD.spl~  // 
+
+COPY ~GArcher/G!weapo1.spl~ ~override/G!weapo1.spl~  // 
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY DESC @009
+
+COPY ~GArcher/G!weapo2.spl~ ~override/G!weapo2.spl~  // 
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY DESC @009
+
+COPY ~GArcher/G!weapo3.spl~ ~override/G!weapo3.spl~  // 
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY DESC @009
+
+COPY ~GArcher/G!weapo4.spl~ ~override/G!weapo4.spl~  // 
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY DESC @009
+
+COPY ~GArcher/G!weapo5.spl~ ~override/G!weapo5.spl~  // 
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY DESC @009
+
+COPY ~GArcher/G!weapo6.spl~ ~override/G!weapo6.spl~  // 
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY DESC @009
+
+COPY ~GArcher/G!weapo7.spl~ ~override/G!weapo7.spl~  // 
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY DESC @009
+
+COPY ~GArcher/G!lock.spl~ ~override/G!lock.spl~  // 
+  SAY NAME1 @014
+  SAY NAME2 @014
+  SAY DESC @014
+
+COPY ~GArcher/G!eruma.spl~ ~override/G!eruma.spl~  // 
+  SAY NAME1 @015
+  SAY NAME2 @015
+  SAY UNIDENTIFIED_DESC @030
+  SAY DESC @015
+SAY 0x12e @027
+
+COPY ~GArcher/G!gaoden.spl~ ~override/G!gaoden.spl~  // 
+  SAY NAME1 @016
+  SAY NAME2 @016
+  SAY UNIDENTIFIED_DESC @017
+  SAY DESC @016
+
+COPY ~GArcher/G!glass.itm~ ~override/G!glass.itm~  // 
+  SAY NAME1 @005
+  SAY NAME2 @005
+  SAY DESC @023
+
+COPY ~GArcher/G!black.itm~ ~override/G!black.itm~  // 
+  SAY NAME1 @006
+  SAY NAME2 @006
+  SAY DESC @024
+
+COPY ~GArcher/G!lianda.itm~ ~override/G!lianda.itm~  // 
+  SAY NAME1 @007
+  SAY NAME2 @007
+  SAY DESC @025
+
+COPY ~GArcher/G!icesw.itm~ ~override/G!icesw.itm~  // 
+  SAY NAME1 @008
+  SAY NAME2 @008
+  SAY DESC @026
+
+COPY ~GArcher/G!ex.itm~ ~override/G!ex.itm~  // 
+  SAY NAME1 @021
+  SAY NAME2 @021
+  SAY DESC @028
+
+COPY ~GArcher/G!times.itm~ ~override/G!times.itm~  // 
+  SAY NAME1 @039
+  SAY NAME2 @039
+  SAY DESC @040
+
+COPY ~GArcher/G!helm.itm~ ~override/G!helm.itm~  // 
+  SAY NAME1 @036
+  SAY NAME2 @036
+  SAY DESC @037
+
+COPY ~GArcher/G!spear.itm~ ~override/G!spear.itm~  // 
+  SAY NAME1 @022
+  SAY NAME2 @022
+  SAY DESC @029
+
+COPY ~GArcher/G!king.SPL~ ~override/G!king.SPL~  // 
+  SAY NAME1 @038
+  SAY NAME2 @038
+  SAY DESC @038
+
+COPY ~GArcher/G!CHANGE.SPL~ ~override/G!CHANGE.SPL~  // 
+  SAY NAME1 @031
+  SAY NAME2 @031
+  SAY DESC @031
+
+COPY ~GArcher/G!CHANO.SPL~ ~override/G!CHANO.SPL~  // 
+  SAY NAME1 @032
+  SAY NAME2 @032
+  SAY DESC @032
+
+COPY ~GArcher/G!CHAYES.SPL~ ~override/G!CHAYES.SPL~  // 
+  SAY NAME1 @033
+  SAY NAME2 @033
+  SAY DESC @033
+
+COPY ~GArcher/G!hit.spl~ ~override/G!hit.spl~  // 
+
+
+COPY ~garcher/lugar.2da~ ~override/lugar.2da~
+
+COPY ~garcher/g!CHANGE.2da~ ~override/g!CHANGE.2da~
+
+COPY ~garcher/g!srain.eff~ ~override/g!srain.eff~
+
+COPY ~garcher/g!stop.eff~ ~override/g!stop.eff~
+
+COPY ~garcher/g!CHANGE.BCS~ ~override/g!CHANGE.BCS~
+
+EXTEND_TOP  ~G!CHANGE.bcs~  ~GARCHER/G!CHANGE.baf~
+
+AT_INTERACTIVE_EXIT ~copyer/readme.txt~

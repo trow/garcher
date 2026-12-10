@@ -1,0 +1,16 @@
+IF
+  race(myself,human)
+  GLOBAL("g!CHANGE","LOCALS",0)
+THEN
+  RESPONSE #100
+  ADDKIT(Garcher)
+  SETGLOBAL("g!CHANGE","LOCALS",1)
+END
+
+IF
+  !race(myself,human)
+  GLOBAL("g!CHANGE","LOCALS",0)
+THEN
+  RESPONSE #100
+  SETGLOBAL("g!CHANGE","LOCALS",1)
+END
