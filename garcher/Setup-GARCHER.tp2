@@ -1,5 +1,6 @@
 BACKUP ~GArcher/backup~ // Backup directory 
 AUTHOR ~wyk1987314@sina.com~ // Author's e-mail address 
+LANGUAGE ~English~ ~English~ ~copyer/setup.tra~ // English
 LANGUAGE ~Chinese(Simplified)~ ~chs~ ~GArcher/chs/setup.tra~ // Chinese(Simplified)
 
 //****************************
@@ -8,6 +9,10 @@ LANGUAGE ~Chinese(Simplified)~ ~chs~ ~GArcher/chs/setup.tra~ // Chinese(Simplifi
 
 BEGIN @001 // GArcher Kit 
 
+ACTION_IF GAME_IS ~bgee bg2ee eet~ OR FILE_EXISTS_IN_GAME BD1000.are THEN BEGIN
+
+	INCLUDE ~GArcher/lib/fl#add_kit_ee.tpa~
+	
 ADD_KIT ~GArcher~ // GArcher
 ~GArcher              1           1           1           1           1           1		           1           1~
 ~GArcher       2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
@@ -27,7 +32,7 @@ ADD_KIT ~GArcher~ // GArcher
  SAY @004
 
 
-ADD_KIT ~GHERO~ // GArcher	 前身
+ADD_KIT ~GHERO~ // GArcher	 鍓嶈韩
 ~GHERO              1           1           1           1           1           1		           1           1~
 ~GHERO       2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
 ~GHERO              13       0        16       0       0        17~
@@ -45,6 +50,13 @@ ADD_KIT ~GHERO~ // GArcher	 前身
  SAY @019
  SAY @020
 
+	LAF fl#add_kit_ee
+	  STR_VAR
+	    kit_name = GHERO
+
+	END
+
+END  
   
 COPY_EXISTING ~Projectl.IDS~ ~override/Projectl.IDS~
 //
